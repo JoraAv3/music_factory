@@ -1,0 +1,94 @@
+# Lyrics — Track #1 «Luys» | Sevan Sun
+
+> Brand: Sevan Sun | Project: projects/armenian-reggae
+
+---
+
+## Метаданные трека
+
+- **Название:** Լույս (Luys)
+- **Ниша:** armenian reggae / dancehall
+- **Hook (1 фраза):** Լույս միացիր
+- **Язык:** hy (+ en tagline in chorus)
+- **BPM / mood:** 95 / warm, summer, feel-good
+
+---
+
+## Suno Style
+
+```
+armenian reggae, dancehall groove, 95 bpm, male vocals,
+summer vibe, warm, guitar, feel-good, party, major key, tiktok ready, 2020s
+```
+
+---
+
+## Текст
+
+```
+[Intro]
+Yeah, Sevan Sun
+
+[Verse]
+Արևը բարձրացավ, օրը նոր է
+Քայլում եմ առաջ, չեմ նայում հետ
+Լծոմը թեթև, սիրտը թռչում է
+Ամառը եկավ, բացիր պատուհանը
+
+[Pre-Chorus]
+Լսիր ռիթմը, մարմինդ հանձնվիր
+Ջերմ օդը կանչում է դուրս
+
+[Chorus]
+Լույս միացիր, լույս միացիր
+Ամառը մերն է, եկ պարի
+Լույս միացիր, լույս միացիր
+Sevan Sun, feel the vibe
+
+[Verse]
+Ընկերներ կան կողքիս
+Երաժշտությունը մեզ է տանում
+Ջրի ափը արևի տակ է
+Սա մեր պահն է, մի բաց թող
+
+[Chorus]
+Լույս միացիր, լույս միացիր
+Ամառը մերն է, եկ պարի
+Լույս միացիր, լույս միացիր
+Sevan Sun, feel the vibe
+
+[Bridge]
+Hands up, summer night
+Light inside, shine so bright
+
+[Final Chorus]
+Լույս միացիր, լույս միացիր
+Ամառը մերն է, եկ պարի
+Լույս միացիր, լույս միացիր
+Sevan Sun, feel the vibe
+
+[Outro]
+Luys, yeah
+```
+
+---
+
+## Shorts-фрагмент
+
+**Секунды:** 0:00 – 0:18 (chorus, zero intro)
+
+```
+Լույս միացիր, լույս միացիր
+Ամառը մերն է, եկ պարի
+```
+
+**On-screen:** `ԼՒՅՍ ՄԻԱՑԻՐ ☀️`
+
+---
+
+## Чеклист
+
+- [x] Припев ≤ 8 слов в главной строке
+- [ ] Прочитан вслух — ритм OK
+- [ ] Suno test — vocal clarity
+- [ ] Shorts cut exported

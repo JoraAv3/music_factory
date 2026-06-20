@@ -1,0 +1,71 @@
+{
+  "$schema": "../agent-config.schema.json",
+  "id": "market-research",
+  "version": "1.0.0",
+  "name": "Market Research",
+  "description": "Niche analysis, competitor matrix, trend signals",
+  "role": "market_research",
+  "status": "enabled",
+  "sortOrder": 5,
+  "specPath": "agents/market-research.md",
+  "readPaths": [
+    "RULES.md",
+    "MARKET_RESEARCH.md",
+    "knowledge/competitors.md",
+    "knowledge/trends-log.md",
+    "knowledge/tiktok.md",
+    "knowledge/viral-patterns.md",
+    "projects/{projectSlug}/concept.md",
+    "projects/{projectSlug}/analytics.md"
+  ],
+  "writePaths": [
+    "knowledge/competitors.md",
+    "knowledge/trends-log.md",
+    "projects/{projectSlug}/analytics.md"
+  ],
+  "inputFields": [
+    {
+      "name": "brief",
+      "type": "textarea",
+      "label": "Research brief",
+      "required": true,
+      "placeholder": "Niche, geography, competitors to watch, timeframe…"
+    },
+    {
+      "name": "niche",
+      "type": "select",
+      "label": "Niche focus",
+      "options": ["armenian reggae", "trap", "emotional", "diaspora pop"]
+    },
+    {
+      "name": "platform",
+      "type": "select",
+      "label": "Primary platform",
+      "options": ["TikTok", "YouTube", "Spotify", "Instagram"]
+    }
+  ],
+  "outputSchema": {
+    "type": "object",
+    "required": ["summary", "proposedChanges"],
+    "properties": {
+      "summary": { "type": "string" },
+      "marketSignals": { "type": "array" },
+      "competitorMatrix": { "type": "array" },
+      "nicheScore": { "type": "object" },
+      "proposedChanges": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["path", "action", "newContent"],
+          "properties": {
+            "path": { "type": "string" },
+            "action": { "enum": ["create", "update"] },
+            "previousContent": { "type": "string" },
+            "newContent": { "type": "string" }
+          }
+        }
+      },
+      "recommendations": { "type": "array", "items": { "type": "string" } }
+    }
+  }
+}

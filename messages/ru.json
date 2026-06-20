@@ -1,0 +1,141 @@
+{
+  "common": {
+    "appName": "Music Factory",
+    "loading": "Загрузка…",
+    "viewAll": "Смотреть все",
+    "back": "Назад",
+    "status": "Статус",
+    "noData": "Нет данных",
+    "readOnly": "Только чтение"
+  },
+  "nav": {
+    "dashboard": "Дашборд",
+    "projects": "Проекты",
+    "agents": "Агенты",
+    "agentRuns": "Запуски агентов",
+    "knowledge": "База знаний",
+    "trends": "Тренды",
+    "calendar": "Контент-календарь",
+    "analytics": "Аналитика",
+    "settings": "Настройки"
+  },
+  "dashboard": {
+    "title": "Дашборд",
+    "subtitle": "Обзор проектов, агентов и последних запусков",
+    "activeProjects": "Активные проекты",
+    "recentRuns": "Последние запуски",
+    "quickActions": "Быстрые действия"
+  },
+  "projects": {
+    "title": "Проекты",
+    "subtitle": "Музыкальные бренды и релизы",
+    "detail": "Детали проекта",
+    "files": "Файлы проекта",
+    "brand": "Бренд",
+    "genre": "Жанр",
+    "status": "Статус",
+    "empty": "Проекты не найдены в projects/",
+    "readOnly": "Только чтение",
+    "fileMissing": "Markdown-файл для этой вкладки не найден",
+    "noRuns": "Запусков агентов для этого проекта пока нет",
+    "tabConcept": "Concept",
+    "tabLyrics": "Lyrics",
+    "tabSunoPrompt": "Suno Prompt",
+    "tabVideoPrompt": "Video Prompt",
+    "tabPublishPlan": "Publish Plan",
+    "tabAnalytics": "Analytics",
+    "tabRuns": "Runs"
+  },
+  "agents": {
+    "title": "Агенты",
+    "subtitle": "AI-агенты для музыки, видео и контента",
+    "detail": "Детали агента",
+    "runAgent": "Запустить агента",
+    "runFormTitle": "Запуск агента",
+    "project": "Проект",
+    "noProject": "Без проекта",
+    "submitting": "Запуск…",
+    "runError": "Ошибка запуска",
+    "spec": "Спецификация",
+    "permissions": "Права доступа",
+    "readPaths": "Чтение",
+    "writePaths": "Запись (после approve)",
+    "recentRuns": "Последние запуски"
+  },
+  "agentRuns": {
+    "title": "Запуски агентов",
+    "subtitle": "История и статусы запусков",
+    "agent": "Агент",
+    "project": "Проект",
+    "started": "Начало",
+    "completed": "Завершено",
+    "duration": "Длительность",
+    "empty": "Запусков пока нет",
+    "summary": "Результат",
+    "input": "Входные данные",
+    "output": "Выход (JSON)",
+    "logs": "Логи",
+    "proposedChanges": "Предложенные изменения",
+    "approvedChanges": "Одобренные изменения",
+    "rawOutput": "Сырой ответ агента",
+    "githubCommits": "GitHub commits",
+    "committed": "В репозитории",
+    "notCommitted": "Только в БД",
+    "commitFailed": "Commit не выполнен",
+    "viewCommit": "Открыть commit"
+  },
+  "knowledge": {
+    "title": "База знаний",
+    "subtitle": "Гайды, правила и исследования — read-only из repo",
+    "searchPlaceholder": "Поиск по названию…",
+    "allCategories": "Все",
+    "results": "Файлов",
+    "empty": "Файл не найден",
+    "selectFile": "Выберите файл в дереве или списке слева",
+    "readOnly": "Только чтение",
+    "treeView": "Дерево",
+    "listView": "Список",
+    "categoryRoot": "Guides",
+    "categoryKnowledge": "Knowledge",
+    "categoryAgents": "Agents",
+    "categoryDocs": "Docs",
+    "categoryPrompts": "Prompts"
+  },
+  "trends": {
+    "title": "Тренды",
+    "subtitle": "Watchlist и анализ трендов"
+  },
+  "calendar": {
+    "title": "Контент-календарь",
+    "subtitle": "Публикации и релизы"
+  },
+  "analytics": {
+    "title": "Аналитика",
+    "subtitle": "KPI и метрики (ручной ввод в MVP)"
+  },
+  "settings": {
+    "title": "Настройки",
+    "subtitle": "Язык, тема и параметры платформы",
+    "language": "Язык",
+    "theme": "Тема",
+    "themeLight": "Светлая",
+    "themeDark": "Тёмная",
+    "themeSystem": "Системная",
+    "authNote": "MVP: Vercel Password Protection. Полная авторизация — Phase 2.",
+    "runtimeNote": "Production runtime: Cursor Cloud only (Phase 2)."
+  },
+  "status": {
+    "DRAFT": "Черновик",
+    "ACTIVE": "Активен",
+    "PAUSED": "Пауза",
+    "ARCHIVED": "Архив",
+    "PENDING": "Ожидание",
+    "RUNNING": "Выполняется",
+    "AWAITING_APPROVAL": "На одобрении",
+    "NEEDS_REVIEW": "Требует проверки",
+    "APPROVED": "Одобрено",
+    "REJECTED": "Отклонено",
+    "FAILED": "Ошибка",
+    "CANCELLED": "Отменено"
+  }
+}

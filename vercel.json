@@ -1,0 +1,9 @@
+{
+  "buildCommand": "node scripts/vercel-build.mjs",
+  "framework": "nextjs",
+  "functions": {
+    "src/app/api/agents/[id]/run/route.ts": {
+      "maxDuration": 300
+    }
+  }
+}

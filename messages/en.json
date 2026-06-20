@@ -1,0 +1,141 @@
+{
+  "common": {
+    "appName": "Music Factory",
+    "loading": "Loading…",
+    "viewAll": "View all",
+    "back": "Back",
+    "status": "Status",
+    "noData": "No data",
+    "readOnly": "Read only"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "agents": "Agents",
+    "agentRuns": "Agent Runs",
+    "knowledge": "Knowledge Base",
+    "trends": "Trends",
+    "calendar": "Content Calendar",
+    "analytics": "Analytics",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of projects, agents, and recent runs",
+    "activeProjects": "Active projects",
+    "recentRuns": "Recent runs",
+    "quickActions": "Quick actions"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Music brands and releases",
+    "detail": "Project detail",
+    "files": "Project files",
+    "brand": "Brand",
+    "genre": "Genre",
+    "status": "Status",
+    "empty": "No projects found in projects/",
+    "readOnly": "Read only",
+    "fileMissing": "Markdown file for this tab was not found",
+    "noRuns": "No agent runs for this project yet",
+    "tabConcept": "Concept",
+    "tabLyrics": "Lyrics",
+    "tabSunoPrompt": "Suno Prompt",
+    "tabVideoPrompt": "Video Prompt",
+    "tabPublishPlan": "Publish Plan",
+    "tabAnalytics": "Analytics",
+    "tabRuns": "Runs"
+  },
+  "agents": {
+    "title": "Agents",
+    "subtitle": "AI agents for music, video, and content",
+    "detail": "Agent detail",
+    "runAgent": "Run agent",
+    "runFormTitle": "Run agent",
+    "project": "Project",
+    "noProject": "No project",
+    "submitting": "Starting…",
+    "runError": "Run failed",
+    "spec": "Specification",
+    "permissions": "Permissions",
+    "readPaths": "Read paths",
+    "writePaths": "Write paths (after approve)",
+    "recentRuns": "Recent runs"
+  },
+  "agentRuns": {
+    "title": "Agent Runs",
+    "subtitle": "Run history and statuses",
+    "agent": "Agent",
+    "project": "Project",
+    "started": "Started",
+    "completed": "Completed",
+    "duration": "Duration",
+    "empty": "No runs yet",
+    "summary": "Summary",
+    "input": "Input",
+    "output": "Output (JSON)",
+    "logs": "Logs",
+    "proposedChanges": "Proposed changes",
+    "approvedChanges": "Approved changes",
+    "rawOutput": "Raw agent response",
+    "githubCommits": "GitHub commits",
+    "committed": "Committed",
+    "notCommitted": "DB only",
+    "commitFailed": "Commit failed",
+    "viewCommit": "View commit"
+  },
+  "knowledge": {
+    "title": "Knowledge Base",
+    "subtitle": "Guides, rules, and research — read-only from repo",
+    "searchPlaceholder": "Search by name…",
+    "allCategories": "All",
+    "results": "Files",
+    "empty": "File not found",
+    "selectFile": "Select a file from the tree or list on the left",
+    "readOnly": "Read only",
+    "treeView": "Tree",
+    "listView": "List",
+    "categoryRoot": "Guides",
+    "categoryKnowledge": "Knowledge",
+    "categoryAgents": "Agents",
+    "categoryDocs": "Docs",
+    "categoryPrompts": "Prompts"
+  },
+  "trends": {
+    "title": "Trends",
+    "subtitle": "Watchlist and trend analysis"
+  },
+  "calendar": {
+    "title": "Content Calendar",
+    "subtitle": "Posts and releases"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "subtitle": "KPIs and metrics (manual entry in MVP)"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Language, theme, and platform options",
+    "language": "Language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "authNote": "MVP: Vercel Password Protection. Full auth — Phase 2.",
+    "runtimeNote": "Production runtime: Cursor Cloud only (Phase 2)."
+  },
+  "status": {
+    "DRAFT": "Draft",
+    "ACTIVE": "Active",
+    "PAUSED": "Paused",
+    "ARCHIVED": "Archived",
+    "PENDING": "Pending",
+    "RUNNING": "Running",
+    "AWAITING_APPROVAL": "Awaiting approval",
+    "NEEDS_REVIEW": "Needs review",
+    "APPROVED": "Approved",
+    "REJECTED": "Rejected",
+    "FAILED": "Failed",
+    "CANCELLED": "Cancelled"
+  }
+}

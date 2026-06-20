@@ -1,0 +1,141 @@
+{
+  "common": {
+    "appName": "Music Factory",
+    "loading": "Բեռնվում է…",
+    "viewAll": "Տեսնել բոլորը",
+    "back": "Հետ",
+    "status": "Կարգավիճակ",
+    "noData": "Տվյալներ չկան",
+    "readOnly": "Միայն կարդալ"
+  },
+  "nav": {
+    "dashboard": "Գլխավոր",
+    "projects": "Նախագծեր",
+    "agents": "Գործակալներ",
+    "agentRuns": "Գործարկումներ",
+    "knowledge": "Գիտելիքների բaza",
+    "trends": "Միտումներ",
+    "calendar": "Բովանդակության օրացույց",
+    "analytics": "Վերլուծություն",
+    "settings": "Կարգավորումներ"
+  },
+  "dashboard": {
+    "title": "Գլխավոր",
+    "subtitle": "Նախագծերի, գործակալների և վերջին գործարկումների ակնարկ",
+    "activeProjects": "Ակտիվ նախագծեր",
+    "recentRuns": "Վերջին գործարկումներ",
+    "quickActions": "Արագ գործողություններ"
+  },
+  "projects": {
+    "title": "Նախագծեր",
+    "subtitle": "Երաժշտական բրենդներ և ռելիզներ",
+    "detail": "Նախագծի մանրամասներ",
+    "files": "Նախագծի ֆայլեր",
+    "brand": "Բրենդ",
+    "genre": "Ժանր",
+    "status": "Կարգավիճակ",
+    "empty": "Նախագծեր չեն գտնվել projects/ -ում",
+    "readOnly": "Միայն կարդալ",
+    "fileMissing": "Markdown ֆայլը չի գտնվել",
+    "noRuns": "Գործարկումներ դեռ չկան",
+    "tabConcept": "Concept",
+    "tabLyrics": "Lyrics",
+    "tabSunoPrompt": "Suno Prompt",
+    "tabVideoPrompt": "Video Prompt",
+    "tabPublishPlan": "Publish Plan",
+    "tabAnalytics": "Analytics",
+    "tabRuns": "Runs"
+  },
+  "agents": {
+    "title": "Գործակալներ",
+    "subtitle": "AI գործակալներ երաժշտության, վիդեo's և բովանդակության համար",
+    "detail": "Գործակալի մանրամասներ",
+    "runAgent": "Գործարկել",
+    "runFormTitle": "Գործակալի գործարկում",
+    "project": "Նախագիծ",
+    "noProject": "Առանց նախագծի",
+    "submitting": "Գործարկվում է…",
+    "runError": "Գործարկման սխալ",
+    "spec": "Սպեցիֆիկացիա",
+    "permissions": "Թույլտվություններ",
+    "readPaths": "Կարդալ",
+    "writePaths": "Գրել (approve-ից հետո)",
+    "recentRuns": "Վերջին գործարկումներ"
+  },
+  "agentRuns": {
+    "title": "Գործարկումներ",
+    "subtitle": "Գործարկումների պատմություն և կարգավիճակներ",
+    "agent": "Գործակալ",
+    "project": "Նախագիծ",
+    "started": "Սկիզբ",
+    "completed": "Ավարտ",
+    "duration": "Տևողություն",
+    "empty": "Գործարկումներ չկան",
+    "summary": "Արդյունք",
+    "input": "Մուտք",
+    "output": "Ելք (JSON)",
+    "logs": "Լогեր",
+    "proposedChanges": "Առաջարկված փոփոխություններ",
+    "approvedChanges": "Հաստատված փոփոխություններ",
+    "rawOutput": "Գործակալի հում պատասխան",
+    "githubCommits": "GitHub commits",
+    "committed": "Commit արված",
+    "notCommitted": "ՄՌ DB",
+    "commitFailed": "Commit ձախողվեց",
+    "viewCommit": "Բացեք commit"
+  },
+  "knowledge": {
+    "title": "Գիտելիքների բaza",
+    "subtitle": "Ուղեցույցներ և հետազոտություններ — read-only repo-ից",
+    "searchPlaceholder": "Որոնել անունով…",
+    "allCategories": "Բոլորը",
+    "results": "Ֆայլեր",
+    "empty": "Ֆայլը չի գտնվել",
+    "selectFile": "Ընտրեք ֆայլ ձախ panel-ից",
+    "readOnly": "Միայն կարդալ",
+    "treeView": "Ծառ",
+    "listView": "Ցանկ",
+    "categoryRoot": "Guides",
+    "categoryKnowledge": "Knowledge",
+    "categoryAgents": "Agents",
+    "categoryDocs": "Docs",
+    "categoryPrompts": "Prompts"
+  },
+  "trends": {
+    "title": "Միտումներ",
+    "subtitle": "Watchlist և միտումների վերլուծություն"
+  },
+  "calendar": {
+    "title": "Բովանդակության օրացույց",
+    "subtitle": "Հրապարակումներ և ռելիզներ"
+  },
+  "analytics": {
+    "title": "Վերլուծություն",
+    "subtitle": "KPI և մետրիկներ (MVP-ում ձручной)"
+  },
+  "settings": {
+    "title": "Կարգավորումներ",
+    "subtitle": "Լեզու, թեմա և հ платформայի պարամետրեր",
+    "language": "Լեզու",
+    "theme": "Թema",
+    "themeLight": "Բաց",
+    "themeDark": "Մուգ",
+    "themeSystem": "Համակարգ",
+    "authNote": "MVP: Vercel Password Protection. Ամբողջական auth — Phase 2.",
+    "runtimeNote": "Production runtime: Cursor Cloud only (Phase 2)."
+  },
+  "status": {
+    "DRAFT": "Ս черновик",
+    "ACTIVE": "Ակտիվ",
+    "PAUSED": "Դադար",
+    "ARCHIVED": "Արխив",
+    "PENDING": "Սպասում",
+    "RUNNING": "Կատարվում է",
+    "AWAITING_APPROVAL": "Հաստատման",
+    "NEEDS_REVIEW": "Ստուգման է պահանջվում",
+    "APPROVED": "Հաստատված",
+    "REJECTED": "Մերժված",
+    "FAILED": "Սխал",
+    "CANCELLED": "Չեղարկված"
+  }
+}

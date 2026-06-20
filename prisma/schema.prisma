@@ -1,0 +1,167 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+// Local dev default: SQLite (DATABASE_URL=file:./prisma/dev.db)
+// Production: use prisma/schema.postgresql.prisma
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Organization {
+  id        String    @id @default(cuid())
+  name      String
+  slug      String    @unique
+  projects  Project[]
+  createdAt DateTime  @default(now())
+}
+
+model Project {
+  id             String              @id @default(cuid())
+  orgId          String
+  org            Organization        @relation(fields: [orgId], references: [id])
+  slug           String
+  name           String
+  status         ProjectStatus       @default(DRAFT)
+  genre          String?
+  brandName      String?
+  metadata       Json?
+  contentPath    String
+  agentRuns      AgentRun[]
+  contentDrafts  ContentDraft[]
+  analytics      AnalyticsSnapshot[]
+  calendarEvents CalendarEvent[]
+  createdAt      DateTime            @default(now())
+  updatedAt      DateTime            @updatedAt
+
+  @@unique([orgId, slug])
+  @@index([status])
+}
+
+enum ProjectStatus {
+  DRAFT
+  ACTIVE
+  PAUSED
+  ARCHIVED
+}
+
+model Agent {
+  id          String     @id
+  name        String
+  description String
+  role        String
+  configPath  String
+  specPath    String?
+  isEnabled   Boolean    @default(true)
+  sortOrder   Int        @default(0)
+  runs        AgentRun[]
+}
+
+model AgentRun {
+  id              String         @id @default(cuid())
+  agentId         String
+  agent           Agent          @relation(fields: [agentId], references: [id])
+  projectId       String?
+  project         Project?       @relation(fields: [projectId], references: [id])
+  status          AgentRunStatus @default(PENDING)
+  input           Json
+  output          Json?
+  logs            Json?
+  cursorRunId     String?
+  cursorAgentId   String?
+  errorMessage    String?
+  startedAt       DateTime?
+  completedAt     DateTime?
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+  contentDrafts   ContentDraft[]
+
+  @@index([agentId, createdAt])
+  @@index([projectId, createdAt])
+  @@index([status])
+}
+
+enum AgentRunStatus {
+  PENDING
+  RUNNING
+  AWAITING_APPROVAL
+  NEEDS_REVIEW
+  APPROVED
+  REJECTED
+  FAILED
+  CANCELLED
+}
+
+model ContentDraft {
+  id              String             @id @default(cuid())
+  agentRunId      String
+  agentRun        AgentRun           @relation(fields: [agentRunId], references: [id], onDelete: Cascade)
+  projectId       String?
+  project         Project?           @relation(fields: [projectId], references: [id])
+  path            String
+  action          String
+  previousContent String?
+  newContent      String
+  diff            String?
+  status          ContentDraftStatus @default(PENDING)
+  commitSha       String?
+  commitUrl       String?
+  commitError     String?
+  createdAt       DateTime           @default(now())
+  updatedAt       DateTime           @updatedAt
+
+  @@index([projectId])
+  @@index([agentRunId])
+  @@index([status])
+}
+
+enum ContentDraftStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model AnalyticsSnapshot {
+  id         String    @id @default(cuid())
+  projectId  String?
+  project    Project?  @relation(fields: [projectId], references: [id])
+  platform   Platform
+  metricDate DateTime
+  metrics    Json
+  source     String    @default("manual")
+  createdAt  DateTime  @default(now())
+
+  @@index([projectId, metricDate])
+}
+
+enum Platform {
+  TIKTOK
+  YOUTUBE
+  INSTAGRAM
+  SPOTIFY
+}
+
+model CalendarEvent {
+  id          String    @id @default(cuid())
+  projectId   String
+  project     Project   @relation(fields: [projectId], references: [id])
+  title       String
+  eventType   String
+  platform    Platform?
+  scheduledAt DateTime
+  status      String    @default("planned")
+  metadata    Json?
+  createdAt   DateTime  @default(now())
+
+  @@index([projectId, scheduledAt])
+}
+
+model UserSettings {
+  id          String @id @default(cuid())
+  userId      String @unique
+  locale      String @default("ru")
+  theme       String @default("system")
+  preferences Json?
+}

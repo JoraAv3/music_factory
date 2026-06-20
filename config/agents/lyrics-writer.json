@@ -1,0 +1,65 @@
+{
+  "$schema": "../agent-config.schema.json",
+  "id": "lyrics-writer",
+  "version": "1.0.0",
+  "name": "Lyrics Writer",
+  "description": "Armenian lyrics, hooks, Shorts fragments",
+  "role": "lyrics_writer",
+  "status": "enabled",
+  "sortOrder": 2,
+  "specPath": "agents/lyrics-writer.md",
+  "readPaths": [
+    "RULES.md",
+    "MUSIC_GUIDE.md",
+    "PROMPTS/lyrics.txt",
+    "projects/{projectSlug}/concept.md",
+    "projects/{projectSlug}/lyrics.md"
+  ],
+  "writePaths": [
+    "projects/{projectSlug}/lyrics.md"
+  ],
+  "inputFields": [
+    {
+      "name": "brief",
+      "type": "textarea",
+      "label": "Lyrics brief",
+      "required": true,
+      "placeholder": "Theme, hook phrase, language mix, mood…"
+    },
+    {
+      "name": "hook",
+      "type": "text",
+      "label": "Hook phrase",
+      "required": true
+    },
+    {
+      "name": "language",
+      "type": "select",
+      "label": "Primary language",
+      "options": ["hy", "hy+en", "en"]
+    }
+  ],
+  "outputSchema": {
+    "type": "object",
+    "required": ["summary", "proposedChanges"],
+    "properties": {
+      "summary": { "type": "string" },
+      "lyrics": { "type": "object" },
+      "shortsFragment": { "type": "string" },
+      "proposedChanges": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["path", "action", "newContent"],
+          "properties": {
+            "path": { "type": "string" },
+            "action": { "enum": ["create", "update"] },
+            "previousContent": { "type": "string" },
+            "newContent": { "type": "string" }
+          }
+        }
+      },
+      "checklist": { "type": "array", "items": { "type": "string" } }
+    }
+  }
+}

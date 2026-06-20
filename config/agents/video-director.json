@@ -1,0 +1,65 @@
+{
+  "$schema": "../agent-config.schema.json",
+  "id": "video-director",
+  "version": "1.0.0",
+  "name": "Video Director",
+  "description": "Shot lists, AI video prompts, A/B/C formats",
+  "role": "video_director",
+  "status": "enabled",
+  "sortOrder": 4,
+  "specPath": "agents/video-director.md",
+  "readPaths": [
+    "RULES.md",
+    "VIDEO_GUIDE.md",
+    "knowledge/viral-patterns.md",
+    "projects/{projectSlug}/concept.md",
+    "projects/{projectSlug}/lyrics.md",
+    "projects/{projectSlug}/video-prompt.md"
+  ],
+  "writePaths": [
+    "projects/{projectSlug}/video-prompt.md"
+  ],
+  "inputFields": [
+    {
+      "name": "brief",
+      "type": "textarea",
+      "label": "Video brief",
+      "required": true,
+      "placeholder": "Visual mood, hook moment, format A/B/C preferences…"
+    },
+    {
+      "name": "format",
+      "type": "select",
+      "label": "Primary format",
+      "options": ["lyric sunset", "AI cinematic", "POV", "dance loop"]
+    },
+    {
+      "name": "durationSec",
+      "type": "number",
+      "label": "Clip duration (sec)"
+    }
+  ],
+  "outputSchema": {
+    "type": "object",
+    "required": ["summary", "proposedChanges"],
+    "properties": {
+      "summary": { "type": "string" },
+      "shotList": { "type": "array" },
+      "aiPrompt": { "type": "string" },
+      "abcVersions": { "type": "array" },
+      "proposedChanges": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["path", "action", "newContent"],
+          "properties": {
+            "path": { "type": "string" },
+            "action": { "enum": ["create", "update"] },
+            "previousContent": { "type": "string" },
+            "newContent": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

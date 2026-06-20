@@ -1,0 +1,69 @@
+{
+  "$schema": "../agent-config.schema.json",
+  "id": "music-producer",
+  "version": "1.0.0",
+  "name": "Music Producer",
+  "description": "Creates track concept, structure, Suno/Udio prompts",
+  "role": "music_producer",
+  "status": "enabled",
+  "sortOrder": 1,
+  "specPath": "agents/music-producer.md",
+  "readPaths": [
+    "RULES.md",
+    "MUSIC_GUIDE.md",
+    "knowledge/suno.md",
+    "knowledge/udio.md",
+    "projects/{projectSlug}/concept.md",
+    "projects/{projectSlug}/lyrics.md",
+    "projects/{projectSlug}/suno-prompt.md"
+  ],
+  "writePaths": [
+    "projects/{projectSlug}/concept.md",
+    "projects/{projectSlug}/suno-prompt.md"
+  ],
+  "inputFields": [
+    {
+      "name": "brief",
+      "type": "textarea",
+      "label": "Track brief",
+      "required": true,
+      "placeholder": "Describe track mood, hook idea, BPM target…"
+    },
+    {
+      "name": "genre",
+      "type": "select",
+      "label": "Genre",
+      "options": ["armenian reggae", "trap", "emotional", "dancehall"]
+    },
+    {
+      "name": "bpm",
+      "type": "number",
+      "label": "BPM target"
+    }
+  ],
+  "outputSchema": {
+    "type": "object",
+    "required": ["summary", "proposedChanges"],
+    "properties": {
+      "summary": { "type": "string" },
+      "trackConcept": { "type": "object" },
+      "sunoPrompt": { "type": "object" },
+      "udioPrompt": { "type": "object" },
+      "proposedChanges": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["path", "action", "newContent"],
+          "properties": {
+            "path": { "type": "string" },
+            "action": { "enum": ["create", "update"] },
+            "previousContent": { "type": "string" },
+            "newContent": { "type": "string" }
+          }
+        }
+      },
+      "risks": { "type": "array", "items": { "type": "string" } },
+      "nextActions": { "type": "array", "items": { "type": "string" } }
+    }
+  }
+}
